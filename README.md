@@ -304,7 +304,6 @@ These improvements would help support higher throughput and concurrent audit wor
 **Project:** VoxGuard AI  
 **Domain:** AI Safety, Voice Agents, Compliance and Invariant Verification  
 **Institution:** VIT Chennai  
-**Developed for:** Yubi Hackathon
 
 ---
 
